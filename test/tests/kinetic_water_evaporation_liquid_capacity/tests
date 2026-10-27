@@ -1,0 +1,39 @@
+[Tests]
+  [liquid_capacity_jacobian]
+    type = PetscJacobianTester
+    input = liquid_capacity_jacobian.i
+    ratio_tol = 1e-7
+    difference_tol = 1e10
+    requirement = 'The IMPRES_KIN application shall compute the Jacobian of one-way liquid-capacity-scaled kinetic water evaporation.'
+  []
+  [gas_appearance_jacobian]
+    type = PetscJacobianTester
+    input = liquid_capacity_jacobian.i
+    cli_args = 'ICs/sat_gas/min=0.02 ICs/sat_gas/max=0.08 Kernels/evaporation/gas_saturation_transition_width=0.1 Kernels/liquid_water_transfer/gas_saturation_transition_width=0.1'
+    ratio_tol = 1e-7
+    difference_tol = 1e10
+    requirement = 'The IMPRES_KIN application shall smoothly activate liquid-capacity-scaled evaporation as the gas phase appears.'
+  []
+  [liquid_disappearance_jacobian]
+    type = PetscJacobianTester
+    input = liquid_capacity_jacobian.i
+    cli_args = 'ICs/sat_gas/min=0.92 ICs/sat_gas/max=0.98 Kernels/evaporation/liquid_saturation_transition_width=0.1 Kernels/liquid_water_transfer/liquid_saturation_transition_width=0.1'
+    ratio_tol = 1e-7
+    difference_tol = 1e10
+    requirement = 'The liquid-capacity evaporation transition shall be differentiable as liquid disappears.'
+  []
+  [no_condensation]
+    type = RunApp
+    input = liquid_capacity_jacobian.i
+    cli_args = 'ICs/yh2o/min=0.003 ICs/yh2o/max=0.0031 Preconditioning/check/petsc_options_value=newtonls'
+    expect_out = '1.000000e\+00.*3\.[0-9]+e-03.*3\.[0-9]+e-03'
+    requirement = 'The IMPRES_KIN application shall not transfer water when the gas water mass fraction is above equilibrium.'
+  []
+  [eos_limit_jacobian]
+    type = PetscJacobianTester
+    input = liquid_capacity_eos_jacobian.i
+    ratio_tol = 2e-7
+    difference_tol = 1e10
+    requirement = 'The IMPRES_KIN application shall include pressure, temperature, and salinity derivatives of the equilibrium gas-water limit.'
+  []
+[]

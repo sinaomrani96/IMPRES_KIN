@@ -1,0 +1,30 @@
+[Tests]
+  [equilibrium_salt_jacobian]
+    type = PetscJacobianTester
+    input = equilibrium_salt.i
+    ratio_tol = 1e-7
+    difference_tol = 1e10
+    requirement = 'The IMPRES_KIN application shall compute the Jacobian of conservative equilibrium salt precipitation.'
+  []
+  [precipitation_and_conservation]
+    type = RunApp
+    input = equilibrium_salt.i
+    cli_args = 'Preconditioning/check/petsc_options_value=newtonls'
+    expect_out = '1.000000e\+00.*0.000000e\+00.*2.500000e\+01.*5.000000e\+00.*2.500000e-01.*5.000000e\+00.*2.500000e-01'
+    requirement = 'The IMPRES_KIN application shall precipitate excess dissolved salt to equilibrium while conserving total salt.'
+  []
+  [dissolution_and_conservation]
+    type = RunApp
+    input = equilibrium_salt.i
+    cli_args = 'ICs/xnacl/value=0.20 ICs/solid_salt/value=10 Preconditioning/check/petsc_options_value=newtonls'
+    expect_out = '1.000000e\+00.*0.000000e\+00.*2.500000e\+01.*5.000000e\+00.*2.500000e-01.*5.000000e\+00.*2.500000e-01'
+    requirement = 'The IMPRES_KIN application shall dissolve solid salt into undersaturated brine to equilibrium while conserving total salt.'
+  []
+  [solid_limited_dissolution]
+    type = RunApp
+    input = equilibrium_salt.i
+    cli_args = 'ICs/xnacl/value=0.10 ICs/solid_salt/value=2 Preconditioning/check/petsc_options_value=newtonls'
+    expect_out = '1.000000e\+00.*0.000000e\+00.*1.200000e\+01.*(0.000000e\+00|[0-9]\.[0-9]+e-1[456]).*1.200000e-01.*(0.000000e\+00|[0-9]\.[0-9]+e-1[456]).*1.200000e-01'
+    requirement = 'The IMPRES_KIN application shall cap equilibrium dissolution by the available solid salt mass.'
+  []
+[]

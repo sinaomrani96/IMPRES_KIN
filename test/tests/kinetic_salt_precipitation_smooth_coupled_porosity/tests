@@ -1,0 +1,9 @@
+[Tests]
+  [smooth_coupled_current_porosity_jacobian]
+    type = PetscJacobianTester
+    input = smooth_coupled_current_porosity_jacobian.i
+    ratio_tol = 4e-6
+    difference_tol = 4e-5
+    requirement = 'The IMPRES_KIN application shall compute a consistent Jacobian for smooth kinetic salt precipitation when solid salt is a PorousFlow variable coupled through current porosity and fluid storage.'
+  []
+[]

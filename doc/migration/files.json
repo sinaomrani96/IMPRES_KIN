@@ -1,0 +1,1138 @@
+[
+  {
+    "source": "moose/modules/porous_flow/include/auxkernels/Myvelocity.h",
+    "destination": "include/auxkernels/ImpresKinFractureDarcyVelocity.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/auxkernels/PorousFlowCapillaryPressureAux.h",
+    "destination": "include/auxkernels/ImpresKinCapillaryPressureAux.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/bcs/MyLinearSink.h",
+    "destination": "include/bcs/ImpresKinLinearSink.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/bcs/MyOutFlowBC.h",
+    "destination": "include/bcs/ImpresKinOutflowBC.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/bcs/MySink.h",
+    "destination": "include/bcs/ImpresKinSink.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/bcs/MySinkPTDefiner.h",
+    "destination": "include/bcs/ImpresKinSinkPTDefiner.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/fvkernels/FVPorousFlowKineticPrecipitateMassTimeDerivative.h",
+    "destination": "include/fvkernels/FVImpresKinKineticPrecipitateMassTimeDerivative.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/fvkernels/FVPorousFlowKineticSaltPrecipitation.h",
+    "destination": "include/fvkernels/FVImpresKinKineticSaltPrecipitation.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/fvkernels/FVPorousFlowKineticWaterEvaporationThresholdCurrentPorosity.h",
+    "destination": "include/fvkernels/FVImpresKinKineticWaterEvaporationThresholdCurrentPorosity.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/ics/MyIC.h",
+    "destination": "include/ics/ImpresKinFileInitialCondition.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/ADPorousFlowEquilibriumSaltPrecipitation.h",
+    "destination": "include/kernels/ADImpresKinEquilibriumSaltPrecipitation.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/ADPorousFlowKineticPrecipitateMassTimeDerivative.h",
+    "destination": "include/kernels/ADImpresKinKineticPrecipitateMassTimeDerivative.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/ADPorousFlowKineticSaltPrecipitation.h",
+    "destination": "include/kernels/ADImpresKinKineticSaltPrecipitation.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/ADPorousFlowLagrangeSaltEquilibrium.h",
+    "destination": "include/kernels/ADImpresKinLagrangeSaltEquilibrium.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/ADPorousFlowLagrangeSaltTransfer.h",
+    "destination": "include/kernels/ADImpresKinLagrangeSaltTransfer.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/ADPorousFlowPrecipitateMassTimeDerivative.h",
+    "destination": "include/kernels/ADImpresKinPrecipitateMassTimeDerivative.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/MyDispersion.h",
+    "destination": "include/kernels/ImpresKinDispersion.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowConservativeEquilibriumWaterEvaporation.h",
+    "destination": "include/kernels/ImpresKinConservativeEquilibriumWaterEvaporation.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowEquilibriumSaltPrecipitation.h",
+    "destination": "include/kernels/ImpresKinEquilibriumSaltPrecipitation.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowEquilibriumWaterEvaporation.h",
+    "destination": "include/kernels/ImpresKinEquilibriumWaterEvaporation.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowInactiveGasWaterConstraint.h",
+    "destination": "include/kernels/ImpresKinInactiveGasWaterConstraint.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowKineticPrecipitateMassTimeDerivative.h",
+    "destination": "include/kernels/ImpresKinKineticPrecipitateMassTimeDerivative.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowKineticSaltPrecipitation.h",
+    "destination": "include/kernels/ImpresKinKineticSaltPrecipitation.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowKineticSaltPrecipitationCurrentPorosity.h",
+    "destination": "include/kernels/ImpresKinKineticSaltPrecipitationCurrentPorosity.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowKineticSaltPrecipitationSmoothCoupledPorosity.h",
+    "destination": "include/kernels/ImpresKinKineticSaltPrecipitationSmoothCoupledPorosity.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowKineticSaltPrecipitationSmoothCurrentPorosity.h",
+    "destination": "include/kernels/ImpresKinKineticSaltPrecipitationSmoothCurrentPorosity.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowKineticWaterEvaporation.h",
+    "destination": "include/kernels/ImpresKinKineticWaterEvaporation.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowKineticWaterEvaporationCurrentPorosity.h",
+    "destination": "include/kernels/ImpresKinKineticWaterEvaporationCurrentPorosity.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowKineticWaterEvaporationGasCapacity.h",
+    "destination": "include/kernels/ImpresKinKineticWaterEvaporationGasCapacity.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowKineticWaterEvaporationGasSwitch.h",
+    "destination": "include/kernels/ImpresKinKineticWaterEvaporationGasSwitch.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowKineticWaterEvaporationLiquidCapacity.h",
+    "destination": "include/kernels/ImpresKinKineticWaterEvaporationLiquidCapacity.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowKineticWaterEvaporationSaturationThreshold.h",
+    "destination": "include/kernels/ImpresKinKineticWaterEvaporationSaturationThreshold.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowKineticWaterEvaporationThresholdCurrentPorosity.h",
+    "destination": "include/kernels/ImpresKinKineticWaterEvaporationThresholdCurrentPorosity.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowLagrangeSaltEquilibrium.h",
+    "destination": "include/kernels/ImpresKinLagrangeSaltEquilibrium.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowLagrangeSaltTransfer.h",
+    "destination": "include/kernels/ImpresKinLagrangeSaltTransfer.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowLagrangeWaterEquilibrium.h",
+    "destination": "include/kernels/ImpresKinLagrangeWaterEquilibrium.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/kernels/PorousFlowLagrangeWaterTransfer.h",
+    "destination": "include/kernels/ImpresKinLagrangeWaterTransfer.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/ADPorousFlowBrine.h",
+    "destination": "include/materials/ADImpresKinBrine.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/ADPorousFlowEvaporationMassFraction.h",
+    "destination": "include/materials/ADImpresKinEvaporationMassFraction.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/ADPorousFlowKineticHaliteVolumeFraction.h",
+    "destination": "include/materials/ADImpresKinKineticHaliteVolumeFraction.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/ADPorousFlowPorosityCurrentKineticHalite.h",
+    "destination": "include/materials/ADImpresKinPorosityCurrentKineticHalite.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/ADPorousFlowPorosityCurrentMineral.h",
+    "destination": "include/materials/ADImpresKinPorosityCurrentMineral.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/MyFluid.h",
+    "destination": "include/materials/ImpresKinConstantFluid.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/MyIncGas.h",
+    "destination": "include/materials/ImpresKinConstantGas.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/MyIncLiq.h",
+    "destination": "include/materials/ImpresKinConstantLiquid.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/MyPermFromVar.h",
+    "destination": "include/materials/ImpresKinAperturePermeability.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/PorousFlow2PhasePSQp.h",
+    "destination": "include/materials/ImpresKin2PhasePSQp.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/PorousFlowEvaporationMassFraction.h",
+    "destination": "include/materials/ImpresKinEvaporationMassFraction.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/PorousFlowKineticHaliteVolumeFraction.h",
+    "destination": "include/materials/ImpresKinKineticHaliteVolumeFraction.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/PorousFlowPermeabilityKozenyCarmanPorosityZero.h",
+    "destination": "include/materials/ImpresKinPermeabilityKozenyCarmanPorosityZero.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/PorousFlowPermeabilityKozenyCarmanPorosityZeroStateful.h",
+    "destination": "include/materials/ImpresKinPermeabilityKozenyCarmanPorosityZeroStateful.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/PorousFlowPorosityCurrentKineticHalite.h",
+    "destination": "include/materials/ImpresKinPorosityCurrentKineticHalite.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/materials/PorousFlowPorosityCurrentMineral.h",
+    "destination": "include/materials/ImpresKinPorosityCurrentMineral.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/userobjects/PorousFlowCapillaryPressureBCLeverettJ.h",
+    "destination": "include/userobjects/ImpresKinCapillaryPressureBCLeverettJ.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/userobjects/PorousFlowCapillaryPressureBCLeverettJSmoothLagged.h",
+    "destination": "include/userobjects/ImpresKinCapillaryPressureBCLeverettJSmoothLagged.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/userobjects/PorousFlowCapillaryPressureBCPP.h",
+    "destination": "include/userobjects/ImpresKinCapillaryPressureBCPP.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/utils/MyVariable.h",
+    "destination": "include/utils/ImpresKinGridField.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/auxkernels/Myvelocity.C",
+    "destination": "src/auxkernels/ImpresKinFractureDarcyVelocity.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/auxkernels/PorousFlowCapillaryPressureAux.C",
+    "destination": "src/auxkernels/ImpresKinCapillaryPressureAux.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/bcs/MyLinearSink.C",
+    "destination": "src/bcs/ImpresKinLinearSink.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/bcs/MyOutFlowBC.C",
+    "destination": "src/bcs/ImpresKinOutflowBC.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/bcs/MySink.C",
+    "destination": "src/bcs/ImpresKinSink.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/bcs/MySinkPTDefiner.C",
+    "destination": "src/bcs/ImpresKinSinkPTDefiner.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/fvkernels/FVPorousFlowKineticPrecipitateMassTimeDerivative.C",
+    "destination": "src/fvkernels/FVImpresKinKineticPrecipitateMassTimeDerivative.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/fvkernels/FVPorousFlowKineticSaltPrecipitation.C",
+    "destination": "src/fvkernels/FVImpresKinKineticSaltPrecipitation.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/fvkernels/FVPorousFlowKineticWaterEvaporationThresholdCurrentPorosity.C",
+    "destination": "src/fvkernels/FVImpresKinKineticWaterEvaporationThresholdCurrentPorosity.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/ics/MyIC.C",
+    "destination": "src/ics/ImpresKinFileInitialCondition.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/ADPorousFlowEquilibriumSaltPrecipitation.C",
+    "destination": "src/kernels/ADImpresKinEquilibriumSaltPrecipitation.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/ADPorousFlowKineticPrecipitateMassTimeDerivative.C",
+    "destination": "src/kernels/ADImpresKinKineticPrecipitateMassTimeDerivative.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/ADPorousFlowKineticSaltPrecipitation.C",
+    "destination": "src/kernels/ADImpresKinKineticSaltPrecipitation.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/ADPorousFlowLagrangeSaltEquilibrium.C",
+    "destination": "src/kernels/ADImpresKinLagrangeSaltEquilibrium.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/ADPorousFlowLagrangeSaltTransfer.C",
+    "destination": "src/kernels/ADImpresKinLagrangeSaltTransfer.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/ADPorousFlowPrecipitateMassTimeDerivative.C",
+    "destination": "src/kernels/ADImpresKinPrecipitateMassTimeDerivative.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/MyDispersion.C",
+    "destination": "src/kernels/ImpresKinDispersion.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowConservativeEquilibriumWaterEvaporation.C",
+    "destination": "src/kernels/ImpresKinConservativeEquilibriumWaterEvaporation.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowEquilibriumSaltPrecipitation.C",
+    "destination": "src/kernels/ImpresKinEquilibriumSaltPrecipitation.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowEquilibriumWaterEvaporation.C",
+    "destination": "src/kernels/ImpresKinEquilibriumWaterEvaporation.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowInactiveGasWaterConstraint.C",
+    "destination": "src/kernels/ImpresKinInactiveGasWaterConstraint.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowKineticPrecipitateMassTimeDerivative.C",
+    "destination": "src/kernels/ImpresKinKineticPrecipitateMassTimeDerivative.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowKineticSaltPrecipitation.C",
+    "destination": "src/kernels/ImpresKinKineticSaltPrecipitation.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowKineticSaltPrecipitationCurrentPorosity.C",
+    "destination": "src/kernels/ImpresKinKineticSaltPrecipitationCurrentPorosity.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowKineticSaltPrecipitationSmoothCoupledPorosity.C",
+    "destination": "src/kernels/ImpresKinKineticSaltPrecipitationSmoothCoupledPorosity.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowKineticSaltPrecipitationSmoothCurrentPorosity.C",
+    "destination": "src/kernels/ImpresKinKineticSaltPrecipitationSmoothCurrentPorosity.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowKineticWaterEvaporation.C",
+    "destination": "src/kernels/ImpresKinKineticWaterEvaporation.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowKineticWaterEvaporationCurrentPorosity.C",
+    "destination": "src/kernels/ImpresKinKineticWaterEvaporationCurrentPorosity.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowKineticWaterEvaporationGasCapacity.C",
+    "destination": "src/kernels/ImpresKinKineticWaterEvaporationGasCapacity.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowKineticWaterEvaporationGasSwitch.C",
+    "destination": "src/kernels/ImpresKinKineticWaterEvaporationGasSwitch.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowKineticWaterEvaporationLiquidCapacity.C",
+    "destination": "src/kernels/ImpresKinKineticWaterEvaporationLiquidCapacity.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowKineticWaterEvaporationSaturationThreshold.C",
+    "destination": "src/kernels/ImpresKinKineticWaterEvaporationSaturationThreshold.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowKineticWaterEvaporationThresholdCurrentPorosity.C",
+    "destination": "src/kernels/ImpresKinKineticWaterEvaporationThresholdCurrentPorosity.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowLagrangeSaltEquilibrium.C",
+    "destination": "src/kernels/ImpresKinLagrangeSaltEquilibrium.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowLagrangeSaltTransfer.C",
+    "destination": "src/kernels/ImpresKinLagrangeSaltTransfer.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowLagrangeWaterEquilibrium.C",
+    "destination": "src/kernels/ImpresKinLagrangeWaterEquilibrium.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/kernels/PorousFlowLagrangeWaterTransfer.C",
+    "destination": "src/kernels/ImpresKinLagrangeWaterTransfer.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/ADPorousFlowBrine.C",
+    "destination": "src/materials/ADImpresKinBrine.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/ADPorousFlowEvaporationMassFraction.C",
+    "destination": "src/materials/ADImpresKinEvaporationMassFraction.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/ADPorousFlowKineticHaliteVolumeFraction.C",
+    "destination": "src/materials/ADImpresKinKineticHaliteVolumeFraction.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/ADPorousFlowPorosityCurrentKineticHalite.C",
+    "destination": "src/materials/ADImpresKinPorosityCurrentKineticHalite.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/ADPorousFlowPorosityCurrentMineral.C",
+    "destination": "src/materials/ADImpresKinPorosityCurrentMineral.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/MyFluid.C",
+    "destination": "src/materials/ImpresKinConstantFluid.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/MyIncGas.C",
+    "destination": "src/materials/ImpresKinConstantGas.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/MyIncLiq.C",
+    "destination": "src/materials/ImpresKinConstantLiquid.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/MyPermFromVar.C",
+    "destination": "src/materials/ImpresKinAperturePermeability.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/PorousFlow2PhasePSQp.C",
+    "destination": "src/materials/ImpresKin2PhasePSQp.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/PorousFlowEvaporationMassFraction.C",
+    "destination": "src/materials/ImpresKinEvaporationMassFraction.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/PorousFlowKineticHaliteVolumeFraction.C",
+    "destination": "src/materials/ImpresKinKineticHaliteVolumeFraction.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/PorousFlowPermeabilityKozenyCarmanPorosityZero.C",
+    "destination": "src/materials/ImpresKinPermeabilityKozenyCarmanPorosityZero.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/PorousFlowPermeabilityKozenyCarmanPorosityZeroStateful.C",
+    "destination": "src/materials/ImpresKinPermeabilityKozenyCarmanPorosityZeroStateful.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/PorousFlowPorosityCurrentKineticHalite.C",
+    "destination": "src/materials/ImpresKinPorosityCurrentKineticHalite.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/materials/PorousFlowPorosityCurrentMineral.C",
+    "destination": "src/materials/ImpresKinPorosityCurrentMineral.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/userobjects/PorousFlowCapillaryPressureBCLeverettJ.C",
+    "destination": "src/userobjects/ImpresKinCapillaryPressureBCLeverettJ.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/userobjects/PorousFlowCapillaryPressureBCLeverettJSmoothLagged.C",
+    "destination": "src/userobjects/ImpresKinCapillaryPressureBCLeverettJSmoothLagged.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/userobjects/PorousFlowCapillaryPressureBCPP.C",
+    "destination": "src/userobjects/ImpresKinCapillaryPressureBCPP.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/utils/MyVariable.C",
+    "destination": "src/utils/ImpresKinGridField.C"
+  },
+  {
+    "source": "moose/modules/fluid_properties/include/fluidproperties/BrineFluidPropertiesBeta.h",
+    "destination": "include/fluidproperties/ImpresKinBrineFluidPropertiesBeta.h"
+  },
+  {
+    "source": "moose/modules/fluid_properties/include/fluidproperties/MyFluidProperty.h",
+    "destination": "include/fluidproperties/ImpresKinSinglePhaseFluidProperties.h"
+  },
+  {
+    "source": "moose/modules/fluid_properties/include/fluidproperties/MySimpleFluid.h",
+    "destination": "include/fluidproperties/ImpresKinSimpleFluid.h"
+  },
+  {
+    "source": "moose/modules/fluid_properties/include/fluidproperties/WaterIFC67FluidProperties.h",
+    "destination": "include/fluidproperties/ImpresKinWaterIFC67FluidProperties.h"
+  },
+  {
+    "source": "moose/modules/fluid_properties/src/fluidproperties/BrineFluidPropertiesBeta.C",
+    "destination": "src/fluidproperties/ImpresKinBrineFluidPropertiesBeta.C"
+  },
+  {
+    "source": "moose/modules/fluid_properties/src/fluidproperties/MyFluidProperty.C",
+    "destination": "src/fluidproperties/ImpresKinSinglePhaseFluidProperties.C"
+  },
+  {
+    "source": "moose/modules/fluid_properties/src/fluidproperties/MySimpleFluid.C",
+    "destination": "src/fluidproperties/ImpresKinSimpleFluid.C"
+  },
+  {
+    "source": "moose/modules/fluid_properties/src/fluidproperties/WaterIFC67FluidProperties.C",
+    "destination": "src/fluidproperties/ImpresKinWaterIFC67FluidProperties.C"
+  },
+  {
+    "source": "moose/modules/fluid_properties/unit/include/WaterIFC67FluidPropertiesTest.h",
+    "destination": "unit/include/ImpresKinWaterIFC67FluidPropertiesTest.h"
+  },
+  {
+    "source": "moose/modules/fluid_properties/unit/src/WaterIFC67FluidPropertiesTest.C",
+    "destination": "unit/src/ImpresKinWaterIFC67FluidPropertiesTest.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/include/userobjects/PorousFlowBrineCO2.h",
+    "destination": "include/userobjects/ImpresKinBrineCO2.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/src/userobjects/PorousFlowBrineCO2.C",
+    "destination": "src/userobjects/ImpresKinBrineCO2.C"
+  },
+  {
+    "source": "moose/modules/porous_flow/unit/include/PorousFlowBrineCO2Test.h",
+    "destination": "unit/include/ImpresKinBrineCO2Test.h"
+  },
+  {
+    "source": "moose/modules/porous_flow/unit/src/PorousFlowBrineCO2Test.C",
+    "destination": "unit/src/ImpresKinBrineCO2Test.C"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/evaporation_threshold_bounded.i",
+    "destination": "examples/evaporation_threshold_bounded.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/no_g_newpc.i",
+    "destination": "examples/Salt/no_g_newpc.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/1Dradial.i",
+    "destination": "examples/Salt/1Dradial.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/evaporation_threshold_bounded.i",
+    "destination": "examples/Salt/evaporation_threshold_bounded.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/dryout_single.i",
+    "destination": "examples/Salt/dryout_single.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/noniso.i",
+    "destination": "examples/Salt/noniso.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/fineydry.i",
+    "destination": "examples/Salt/fineydry.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/theis_brineco2_nonisothermal.i",
+    "destination": "examples/Salt/theis_brineco2_nonisothermal.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/with_g.i",
+    "destination": "examples/Salt/with_g.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/dryout_cyclic.i",
+    "destination": "examples/Salt/dryout_cyclic.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/evapkernel.i",
+    "destination": "examples/Salt/evapkernel.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/cold.i",
+    "destination": "examples/Salt/cold.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/cart_no_g.i",
+    "destination": "examples/Salt/cart_no_g.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/evapsalt.i",
+    "destination": "examples/Salt/evapsalt.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/fluidflower.i",
+    "destination": "examples/Salt/fluidflower.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/sattest.i",
+    "destination": "examples/Salt/sattest.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/Betam.i",
+    "destination": "examples/Salt/Betam.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/dryout_with_gravity.i",
+    "destination": "examples/Salt/dryout_with_gravity.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/no_g.i",
+    "destination": "examples/Salt/no_g.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/test_PorousFlow2PhasePS.i",
+    "destination": "examples/Salt/test_PorousFlow2PhasePS.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/oldevap.i",
+    "destination": "examples/Salt/oldevap.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/evap/benchmarkf2.i",
+    "destination": "examples/evap/benchmarkf2.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/evap/benchf2lowdt.i",
+    "destination": "examples/evap/benchf2lowdt.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/evap/benlowevap.i",
+    "destination": "examples/evap/benlowevap.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/evap/benhighevap.i",
+    "destination": "examples/evap/benhighevap.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/evap/evapsalt.i",
+    "destination": "examples/evap/evapsalt.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/evap/case2highratewithad.i",
+    "destination": "examples/evap/case2highratewithad.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/evap/case1lowratenoad.i",
+    "destination": "examples/evap/case1lowratenoad.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/evap/case1lowratewithad.i",
+    "destination": "examples/evap/case1lowratewithad.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/evap/case2highratenoad.i",
+    "destination": "examples/evap/case2highratenoad.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/evap/benchmark.i",
+    "destination": "examples/evap/benchmark.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/kinetic/evaporation_threshold_bounded.i",
+    "destination": "examples/Salt/kinetic/evaporation_threshold_bounded.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/kinetic/evapandnaclnosalt.i",
+    "destination": "examples/Salt/kinetic/evapandnaclnosalt.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/kinetic/evapcase1.i",
+    "destination": "examples/Salt/kinetic/evapcase1.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/kinetic/evapcase2.i",
+    "destination": "examples/Salt/kinetic/evapcase2.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/kinetic/evapsalt.i",
+    "destination": "examples/Salt/kinetic/evapsalt.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/kinetic/case2tra.i",
+    "destination": "examples/Salt/kinetic/case2tra.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/kinetic/newevsa.i",
+    "destination": "examples/Salt/kinetic/newevsa.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/kinetic/evap.i",
+    "destination": "examples/Salt/kinetic/evap.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/kinetic/test_PorousFlow2PhasePS.i",
+    "destination": "examples/Salt/kinetic/test_PorousFlow2PhasePS.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/kinetic/coarsegrid.i",
+    "destination": "examples/Salt/kinetic/coarsegrid.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/kinetic/Base.i",
+    "destination": "examples/Salt/kinetic/Base.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/modules/porous_flow/examples/Salt/kinetic/evapcase3.i",
+    "destination": "examples/Salt/kinetic/evapcase3.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/evaporation_threshold_bounded.i",
+    "destination": "examples/evaporation_threshold_bounded.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/two_layer_input.i",
+    "destination": "examples/DoubleCheck/two_layer_input.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/DL2_coupled_smooth.i",
+    "destination": "examples/DoubleCheck/DL2_coupled_smooth.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/fineydry.i",
+    "destination": "examples/DoubleCheck/fineydry.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/Toughbench3.i",
+    "destination": "examples/DoubleCheck/Toughbench3.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/DL0.i",
+    "destination": "examples/DoubleCheck/DL0.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/kinetic_evaporation_kernels.md",
+    "destination": "examples/DoubleCheck/kinetic_evaporation_kernels.md"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/Case12.i",
+    "destination": "examples/DoubleCheck/Case12.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/DL2_u.i",
+    "destination": "examples/DoubleCheck/DL2_u.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/DL2.i",
+    "destination": "examples/DoubleCheck/DL2.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/OldT.i",
+    "destination": "examples/DoubleCheck/OldT.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/kinetic_evaporation_variants.i",
+    "destination": "examples/DoubleCheck/kinetic_evaporation_variants.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/Toughbench4.i",
+    "destination": "examples/DoubleCheck/Toughbench4.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/Toughbench1.i",
+    "destination": "examples/DoubleCheck/Toughbench1.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/Toughbench0.i",
+    "destination": "examples/DoubleCheck/Toughbench0.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/DL.i",
+    "destination": "examples/DoubleCheck/DL.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/DL2T.i",
+    "destination": "examples/DoubleCheck/DL2T.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/solver_console.txt",
+    "destination": "examples/DoubleCheck/solver_console.txt"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/Toughbench2.i",
+    "destination": "examples/DoubleCheck/Toughbench2.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/EqCase4.i",
+    "destination": "examples/KintoEq/EqCase4.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/PFEq1.i",
+    "destination": "examples/KintoEq/PFEq1.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/EqCase6.i",
+    "destination": "examples/KintoEq/EqCase6.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/EqCase13.i",
+    "destination": "examples/KintoEq/EqCase13.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/FineG3.i",
+    "destination": "examples/KintoEq/FineG3.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/Toughbench3.i",
+    "destination": "examples/KintoEq/Toughbench3.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/FineG2.i",
+    "destination": "examples/KintoEq/FineG2.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/PFEq1_LagrangeSalt.i",
+    "destination": "examples/KintoEq/PFEq1_LagrangeSalt.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/FineG4.i",
+    "destination": "examples/KintoEq/FineG4.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/Toug1.i",
+    "destination": "examples/KintoEq/Toug1.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/EqCase14.i",
+    "destination": "examples/KintoEq/EqCase14.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/PFEq1_PP.i",
+    "destination": "examples/KintoEq/PFEq1_PP.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/EqCase12.i",
+    "destination": "examples/KintoEq/EqCase12.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/CaseAD.i",
+    "destination": "examples/KintoEq/CaseAD.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/NewEqtest.i",
+    "destination": "examples/KintoEq/NewEqtest.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/Toughbench4.i",
+    "destination": "examples/KintoEq/Toughbench4.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/Toughbench1.i",
+    "destination": "examples/KintoEq/Toughbench1.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/EqCase11.i",
+    "destination": "examples/KintoEq/EqCase11.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/Toughbench0.i",
+    "destination": "examples/KintoEq/Toughbench0.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/FineG1.i",
+    "destination": "examples/KintoEq/FineG1.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/PFEq1_Lagrange.i",
+    "destination": "examples/KintoEq/PFEq1_Lagrange.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/Toughbench2.i",
+    "destination": "examples/KintoEq/Toughbench2.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/Toug3.i",
+    "destination": "examples/KintoEq/Toug3.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/EqCase7.i",
+    "destination": "examples/KintoEq/EqCase7.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/EqCase5.i",
+    "destination": "examples/KintoEq/EqCase5.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case8fast.i",
+    "destination": "examples/NewNon/Case8fast.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/EqCase4.i",
+    "destination": "examples/NewNon/EqCase4.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case5ultimatefine.i",
+    "destination": "examples/NewNon/Case5ultimatefine.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case2.i",
+    "destination": "examples/NewNon/Case2.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case4highsl.i",
+    "destination": "examples/NewNon/Case4highsl.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case14.i",
+    "destination": "examples/NewNon/Case14.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Caseorgsmooth.i",
+    "destination": "examples/NewNon/Caseorgsmooth.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case9.i",
+    "destination": "examples/NewNon/Case9.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case11.i",
+    "destination": "examples/NewNon/Case11.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case4lowdt.i",
+    "destination": "examples/NewNon/Case4lowdt.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case13.i",
+    "destination": "examples/NewNon/Case13.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case8.i",
+    "destination": "examples/NewNon/Case8.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case10novaptra.i",
+    "destination": "examples/NewNon/Case10novaptra.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Caseorg.i",
+    "destination": "examples/NewNon/Caseorg.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case4.i",
+    "destination": "examples/NewNon/Case4.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Caseorgsmoothorg.i",
+    "destination": "examples/NewNon/Caseorgsmoothorg.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case4rad.i",
+    "destination": "examples/NewNon/Case4rad.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case12.i",
+    "destination": "examples/NewNon/Case12.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case1.i",
+    "destination": "examples/NewNon/Case1.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case4cart.i",
+    "destination": "examples/NewNon/Case4cart.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case10.i",
+    "destination": "examples/NewNon/Case10.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/CaseAD.i",
+    "destination": "examples/NewNon/CaseAD.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case6.i",
+    "destination": "examples/NewNon/Case6.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case4cartlow.i",
+    "destination": "examples/NewNon/Case4cartlow.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case4lowrate.i",
+    "destination": "examples/NewNon/Case4lowrate.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case11lower.i",
+    "destination": "examples/NewNon/Case11lower.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case11f.i",
+    "destination": "examples/NewNon/Case11f.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case4nosl.i",
+    "destination": "examples/NewNon/Case4nosl.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case7.i",
+    "destination": "examples/NewNon/Case7.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case5.i",
+    "destination": "examples/NewNon/Case5.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Caseorglowevap.i",
+    "destination": "examples/NewNon/Caseorglowevap.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/Case3.i",
+    "destination": "examples/NewNon/Case3.i"
+  },
+  {
+    "source": "moose_custom_salt_evaporation_export_20260731/inputs/salt_evaporation_case.i",
+    "destination": "examples/salt_evaporation_case.i"
+  },
+  {
+    "source": "halite_event_diagnostic/halite_event_lf.i",
+    "destination": "examples/halite_event_diagnostic/halite_event_lf.i"
+  },
+  {
+    "source": "halite_event_diagnostic/halite_event_evaporated_water_storage.i",
+    "destination": "examples/halite_event_diagnostic/halite_event_evaporated_water_storage.i"
+  },
+  {
+    "source": "halite_event_diagnostic/extract_event.py",
+    "destination": "examples/halite_event_diagnostic/extract_event.py"
+  },
+  {
+    "source": "halite_event_diagnostic/halite_event.i",
+    "destination": "examples/halite_event_diagnostic/halite_event.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/conservative_equilibrium_water_evaporation/conservative_equilibrium.i",
+    "destination": "test/tests/conservative_equilibrium_water_evaporation/conservative_equilibrium.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/conservative_equilibrium_water_evaporation/tests",
+    "destination": "test/tests/conservative_equilibrium_water_evaporation/tests"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/equilibrium_salt_precipitation/equilibrium_salt.i",
+    "destination": "test/tests/equilibrium_salt_precipitation/equilibrium_salt.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/equilibrium_salt_precipitation/tests",
+    "destination": "test/tests/equilibrium_salt_precipitation/tests"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/equilibrium_water_evaporation/equilibrium.i",
+    "destination": "test/tests/equilibrium_water_evaporation/equilibrium.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/equilibrium_water_evaporation/tests",
+    "destination": "test/tests/equilibrium_water_evaporation/tests"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_salt_precipitation_smooth_coupled_porosity/smooth_coupled_current_porosity_jacobian.i",
+    "destination": "test/tests/kinetic_salt_precipitation_smooth_coupled_porosity/smooth_coupled_current_porosity_jacobian.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_salt_precipitation_smooth_coupled_porosity/tests",
+    "destination": "test/tests/kinetic_salt_precipitation_smooth_coupled_porosity/tests"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_salt_precipitation_smooth_current_porosity/smooth_current_porosity_jacobian.i",
+    "destination": "test/tests/kinetic_salt_precipitation_smooth_current_porosity/smooth_current_porosity_jacobian.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_salt_precipitation_smooth_current_porosity/tests",
+    "destination": "test/tests/kinetic_salt_precipitation_smooth_current_porosity/tests"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_water_evaporation_current_porosity/current_porosity_jacobian.i",
+    "destination": "test/tests/kinetic_water_evaporation_current_porosity/current_porosity_jacobian.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_water_evaporation_current_porosity/tests",
+    "destination": "test/tests/kinetic_water_evaporation_current_porosity/tests"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_water_evaporation_gas_capacity/gas_capacity_eos_jacobian.i",
+    "destination": "test/tests/kinetic_water_evaporation_gas_capacity/gas_capacity_eos_jacobian.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_water_evaporation_gas_capacity/gas_capacity_jacobian.i",
+    "destination": "test/tests/kinetic_water_evaporation_gas_capacity/gas_capacity_jacobian.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_water_evaporation_gas_capacity/tests",
+    "destination": "test/tests/kinetic_water_evaporation_gas_capacity/tests"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_water_evaporation_gas_switch/gas_switch.i",
+    "destination": "test/tests/kinetic_water_evaporation_gas_switch/gas_switch.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_water_evaporation_gas_switch/tests",
+    "destination": "test/tests/kinetic_water_evaporation_gas_switch/tests"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_water_evaporation_liquid_capacity/liquid_capacity_eos_jacobian.i",
+    "destination": "test/tests/kinetic_water_evaporation_liquid_capacity/liquid_capacity_eos_jacobian.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_water_evaporation_liquid_capacity/liquid_capacity_jacobian.i",
+    "destination": "test/tests/kinetic_water_evaporation_liquid_capacity/liquid_capacity_jacobian.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_water_evaporation_liquid_capacity/tests",
+    "destination": "test/tests/kinetic_water_evaporation_liquid_capacity/tests"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_water_evaporation_saturation_threshold/tests",
+    "destination": "test/tests/kinetic_water_evaporation_saturation_threshold/tests"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_water_evaporation_saturation_threshold/threshold_jacobian.i",
+    "destination": "test/tests/kinetic_water_evaporation_saturation_threshold/threshold_jacobian.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_water_evaporation_threshold_current_porosity/tests",
+    "destination": "test/tests/kinetic_water_evaporation_threshold_current_porosity/tests"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/kinetic_water_evaporation_threshold_current_porosity/threshold_current_porosity.i",
+    "destination": "test/tests/kinetic_water_evaporation_threshold_current_porosity/threshold_current_porosity.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/lagrange_water_equilibrium/lagrange_water_equilibrium.i",
+    "destination": "test/tests/lagrange_water_equilibrium/lagrange_water_equilibrium.i"
+  },
+  {
+    "source": "moose/modules/porous_flow/test/tests/lagrange_water_equilibrium/tests",
+    "destination": "test/tests/lagrange_water_equilibrium/tests"
+  },
+  {
+    "source": "moose/modules/porous_flow/PorousFlowKineticCurrentPorosityFormulation.tex",
+    "destination": "doc/theory/PorousFlowKineticCurrentPorosityFormulation.tex"
+  },
+  {
+    "source": "PorousFlowKineticCurrentPorosity.tex",
+    "destination": "doc/theory/PorousFlowKineticCurrentPorosity.tex"
+  },
+  {
+    "source": "moose/modules/fluid_properties/doc/content/source/fluidproperties/WaterIFC67FluidProperties.md",
+    "destination": "doc/content/source/fluidproperties/ImpresKinWaterIFC67FluidProperties.md"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/DoubleCheck/ex01.bh_lower",
+    "destination": "examples/DoubleCheck/ex01.bh_lower"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/KintoEq/ex01.bh_lower",
+    "destination": "examples/KintoEq/ex01.bh_lower"
+  },
+  {
+    "source": "moose/modules/porous_flow/examples/NewNon/ex01.bh_lower",
+    "destination": "examples/NewNon/ex01.bh_lower"
+  }
+]

@@ -1,0 +1,23 @@
+[Tests]
+  [gas_switch_jacobian]
+    type = PetscJacobianTester
+    input = gas_switch.i
+    ratio_tol = 1e-7
+    difference_tol = 1e10
+    requirement = 'The IMPRES_KIN application shall compute the Jacobian of hard gas-switched kinetic water evaporation using current porosity.'
+  []
+  [inactive_at_threshold]
+    type = RunApp
+    input = gas_switch.i
+    cli_args = 'ICs/sat_gas/min=0.099 ICs/sat_gas/max=0.1 ICs/yh2o/min=0.000999 ICs/yh2o/max=0.001 Preconditioning/check/petsc_options_value=newtonls'
+    expect_out = '1.000000e\+00.*9\.[0-9]+e-04.*9\.[0-9]+e-04'
+    requirement = 'The IMPRES_KIN application shall disable hard-switched evaporation when gas saturation is at or below the specified threshold.'
+  []
+  [fully_active_above_threshold]
+    type = RunApp
+    input = gas_switch.i
+    cli_args = 'ICs/sat_gas/min=0.101 ICs/sat_gas/max=0.102 ICs/yh2o/min=0.001 ICs/yh2o/max=0.001001 Kernels/evaporation/rate_coefficient=1000 Preconditioning/check/petsc_options_value=newtonls'
+    expect_out = '1.000000e\+00.*2\.[0-9]+e-03.*2\.[0-9]+e-03'
+    requirement = 'The IMPRES_KIN application shall apply the full kinetic rate immediately above the gas-saturation threshold without a CO2 activation factor.'
+  []
+[]

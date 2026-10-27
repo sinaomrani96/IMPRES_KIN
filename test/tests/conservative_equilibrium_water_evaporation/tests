@@ -1,0 +1,23 @@
+[Tests]
+  [conservative_equilibrium_jacobian]
+    type = PetscJacobianTester
+    input = conservative_equilibrium.i
+    ratio_tol = 1e-7
+    difference_tol = 1e10
+    requirement = 'The IMPRES_KIN application shall compute the Jacobian of conservative one-timestep equilibrium water transfer.'
+  []
+  [liquid_basis_transfer_and_conservation]
+    type = RunApp
+    input = conservative_equilibrium.i
+    cli_args = 'Preconditioning/check/petsc_options_value=newtonls'
+    expect_out = '1.000000e\+00.*(0.000000e\+00|-?[0-9]\.[0-9]+e-1[3-9]).*[34]\.[0-9]+e-02.*2\.[0-9]+e-02'
+    requirement = 'The IMPRES_KIN application shall use current liquid storage for one-timestep water transfer while applying equal gas and liquid source terms.'
+  []
+  [inactive_below_threshold]
+    type = RunApp
+    input = conservative_equilibrium.i
+    cli_args = 'ICs/sat_gas/min=0.049 ICs/sat_gas/max=0.05 Preconditioning/check/petsc_options_value=newtonls'
+    expect_out = '1.000000e\+00.*[5-9]\.[0-9]+e-04.*[5-9]\.[0-9]+e-04'
+    requirement = 'The IMPRES_KIN application shall not transfer water below the strict gas-saturation threshold.'
+  []
+[]

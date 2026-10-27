@@ -1,0 +1,23 @@
+[Tests]
+  [threshold_current_porosity_jacobian]
+    type = PetscJacobianTester
+    input = threshold_current_porosity.i
+    ratio_tol = 1e-7
+    difference_tol = 1e10
+    requirement = 'The IMPRES_KIN application shall compute the Jacobian of hard-threshold kinetic water evaporation using current porosity.'
+  []
+  [inactive_below_threshold]
+    type = RunApp
+    input = threshold_current_porosity.i
+    cli_args = 'ICs/sat_gas/min=0.049 ICs/sat_gas/max=0.05 ICs/yh2o/min=0.000999 ICs/yh2o/max=0.001 Preconditioning/check/petsc_options_value=newtonls'
+    expect_out = '1.000000e\+00.*9\.[0-9]+e-04.*9\.[0-9]+e-04'
+    requirement = 'The IMPRES_KIN application shall disable hard-threshold current-porosity evaporation below the specified gas saturation.'
+  []
+  [active_above_threshold]
+    type = RunApp
+    input = threshold_current_porosity.i
+    cli_args = 'ICs/sat_gas/min=0.101 ICs/sat_gas/max=0.102 ICs/yh2o/min=0.001 ICs/yh2o/max=0.001001 Kernels/evaporation/rate_coefficient=1000 Preconditioning/check/petsc_options_value=newtonls'
+    expect_out = '1.000000e\+00.*2\.[0-9]+e-03.*2\.[0-9]+e-03'
+    requirement = 'The IMPRES_KIN application shall activate the full kinetic rate immediately above the hard gas-saturation threshold.'
+  []
+[]

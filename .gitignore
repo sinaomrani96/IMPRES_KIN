@@ -346,3 +346,20 @@ binaryoutput
 # Nsight Systems profiling output
 *.nsys-rep
 *.sqlite
+
+# Local MOOSE checkout, simulation output, and editor caches
+/moose/
+*.e
+*.e-s*
+*.csv
+!**/gold/*.csv
+*.log
+.jitcache/
+.jit_cache/
+__pycache__/
+*_out*
+/test/.previous_test_results.json
+/test_results.json
+
+# Version the migration records; MOOSE ignores JSON output by default.
+!/doc/migration/*.json

@@ -1,0 +1,86 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=25mm]{geometry}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage[hidelinks]{hyperref}
+
+% Change this if the two C++ files are not beside this LaTeX document.
+% Example: \renewcommand{\sourcepath}{src/materials}
+\newcommand{\sourcepath}{.}
+
+\definecolor{codebackground}{HTML}{F7F7F7}
+\definecolor{codecomment}{HTML}{4F7F4F}
+\definecolor{codekeyword}{HTML}{1F4E8C}
+\definecolor{codestring}{HTML}{8A3B12}
+\definecolor{linenumber}{HTML}{777777}
+
+\lstdefinestyle{moosecpp}{
+  language=C++,
+  backgroundcolor=\color{codebackground},
+  basicstyle=\ttfamily\small,
+  keywordstyle=\color{codekeyword}\bfseries,
+  commentstyle=\color{codecomment}\itshape,
+  stringstyle=\color{codestring},
+  numbers=left,
+  numberstyle=\scriptsize\color{linenumber},
+  numbersep=8pt,
+  frame=single,
+  rulecolor=\color{black!25},
+  breaklines=true,
+  breakatwhitespace=false,
+  showstringspaces=false,
+  tabsize=2,
+  columns=fullflexible,
+  keepspaces=true,
+  captionpos=b
+}
+
+\newcommand{\cppsource}[2]{%
+  \IfFileExists{\sourcepath/#2}{%
+    \lstinputlisting[
+      style=moosecpp,
+      caption={\texttt{#2}},
+      label={lst:#1}
+    ]{\sourcepath/#2}%
+  }{%
+    \begin{center}
+      \fcolorbox{red!60!black}{red!5}{%
+        \parbox{0.88\linewidth}{%
+          \textbf{Source file not found:} \texttt{\sourcepath/#2}.\\
+          Set \texttt{\string\sourcepath} near the top of this document to
+          the directory containing the source files.
+        }%
+      }
+    \end{center}
+  }%
+}
+
+\title{PorousFlow Kinetic Models Using Current Porosity}
+\author{}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+
+\section{Overview}
+
+This document contains the C++ implementations of the two PorousFlow kinetic
+models that use the current porosity. The source is imported directly during
+LaTeX compilation, so the listings remain synchronized with the corresponding
+\texttt{.C} files.
+
+\section{Water Evaporation with a Porosity Threshold}
+
+\cppsource{water-evaporation}{ImpresKinKineticWaterEvaporationThresholdCurrentPorosity.C}
+
+\clearpage
+\section{Salt Precipitation}
+
+\cppsource{salt-precipitation}{ImpresKinKineticSaltPrecipitationCurrentPorosity.C}
+
+\end{document}

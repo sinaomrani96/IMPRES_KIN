@@ -1,0 +1,482 @@
+[
+  {
+    "input": "examples/DoubleCheck/Case12.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/DoubleCheck/DL.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/DoubleCheck/DL0.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/DoubleCheck/DL2.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/DoubleCheck/DL2T.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/DoubleCheck/DL2_coupled_smooth.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/DoubleCheck/DL2_u.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/DoubleCheck/OldT.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/DoubleCheck/Toughbench0.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/DoubleCheck/Toughbench1.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/DoubleCheck/Toughbench2.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/DoubleCheck/Toughbench3.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/DoubleCheck/Toughbench4.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/DoubleCheck/fineydry.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/DoubleCheck/kinetic_evaporation_variants.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/DoubleCheck/two_layer_input.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/CaseAD.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/EqCase11.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/EqCase12.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/EqCase13.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/EqCase14.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/EqCase4.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/EqCase5.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/EqCase6.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/EqCase7.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/FineG1.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/FineG2.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/FineG3.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/FineG4.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/NewEqtest.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/PFEq1.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/PFEq1_Lagrange.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/PFEq1_LagrangeSalt.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/PFEq1_PP.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/Toug1.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/Toug3.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/Toughbench0.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/Toughbench1.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/Toughbench2.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/Toughbench3.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/KintoEq/Toughbench4.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case1.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case10.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case10novaptra.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case11.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case11f.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case11lower.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case12.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case13.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case14.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case2.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case3.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case4.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case4cart.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case4cartlow.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case4highsl.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case4lowdt.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case4lowrate.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case4nosl.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case4rad.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case5.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case5ultimatefine.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case6.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case7.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case8.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case8fast.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Case9.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/CaseAD.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Caseorg.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Caseorglowevap.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Caseorgsmooth.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/Caseorgsmoothorg.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/NewNon/EqCase4.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/1Dradial.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/Betam.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/cart_no_g.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/cold.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/dryout_cyclic.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/dryout_single.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/dryout_with_gravity.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/evapkernel.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/evaporation_threshold_bounded.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/evapsalt.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/fineydry.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/fluidflower.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/kinetic/Base.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/kinetic/case2tra.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/kinetic/coarsegrid.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/kinetic/evap.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/kinetic/evapandnaclnosalt.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/kinetic/evapcase1.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/kinetic/evapcase2.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/kinetic/evapcase3.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/kinetic/evaporation_threshold_bounded.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/kinetic/evapsalt.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/kinetic/newevsa.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/kinetic/test_PorousFlow2PhasePS.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/no_g.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/no_g_newpc.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/noniso.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/oldevap.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/sattest.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/test_PorousFlow2PhasePS.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/theis_brineco2_nonisothermal.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/Salt/with_g.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/evap/benchf2lowdt.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/evap/benchmark.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/evap/benchmarkf2.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/evap/benhighevap.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/evap/benlowevap.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/evap/case1lowratenoad.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/evap/case1lowratewithad.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/evap/case2highratenoad.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/evap/case2highratewithad.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/evap/evapsalt.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/evaporation_threshold_bounded.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/halite_event_diagnostic/halite_event.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/halite_event_diagnostic/halite_event_evaporated_water_storage.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/halite_event_diagnostic/halite_event_lf.i",
+    "syntax": "passed"
+  },
+  {
+    "input": "examples/salt_evaporation_case.i",
+    "syntax": "passed"
+  }
+]

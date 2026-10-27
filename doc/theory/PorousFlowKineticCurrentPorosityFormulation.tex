@@ -1,0 +1,430 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\pos}[1]{\left[#1\right]_{+}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\title{Physical Formulation of Current-Porosity Water Evaporation\\
+and Salt Precipitation}
+\author{}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This note describes the physical formulation represented by
+\code{ImpresKinKineticWaterEvaporationThresholdCurrentPorosity.C} and
+\code{ImpresKinKineticSaltPrecipitationCurrentPorosity.C}.  The models
+represent local water transfer from liquid to gas and reversible transfer of
+NaCl between dissolved and solid forms.  Both use the current porosity, so the
+reaction magnitudes respond to the pore volume at the present state.
+\end{abstract}
+
+\tableofcontents
+
+\section{Processes represented}
+
+The formulation contains two local kinetic processes:
+\begin{enumerate}
+  \item liquid water evaporates into an existing gas phase when the gas is
+  undersaturated in water; and
+  \item dissolved NaCl precipitates as halite when the liquid is
+  supersaturated, while existing solid halite dissolves when the liquid is
+  undersaturated.
+\end{enumerate}
+
+These terms describe interphase or dissolved--solid mass exchange.  Transport
+by advection, diffusion, or dispersion is handled separately and is not part
+of these kinetic laws.
+
+\section{Notation}
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{>{$}l<{$} p{0.72\linewidth}}
+\toprule
+\text{Symbol} & Meaning\\
+\midrule
+\phi & current porosity, equal to the current pore volume divided by bulk volume\\
+S_\ell,\ S_g & liquid- and gas-phase saturations\\
+\rho_\ell & liquid-phase mass density\\
+Y_{g,w} & mass fraction of water in the gas phase\\
+Y_{g,w}^{\mathrm{eq}} & equilibrium or prescribed limiting water mass fraction in the gas\\
+x & aqueous NaCl mass fraction\\
+x_s & halite solubility expressed as an aqueous mass fraction\\
+m_s & immobile solid-halite mass per unit bulk porous-medium volume\\
+k_e & evaporation rate coefficient\\
+k_p,\ k_d & precipitation and dissolution rate coefficients\\
+\pos{z} & $\max(z,0)$, the positive-part function\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The liquid mass present per unit bulk porous-medium volume is
+\begin{equation}
+  M_\ell=\phi S_\ell\rho_\ell.
+  \label{eq:liquid-inventory}
+\end{equation}
+This inventory scales the evaporation and precipitation rates.
+
+\section{Kinetic water evaporation}
+
+\subsection{Equilibrium water content of the gas}
+
+The maximum water content of the gas is represented by
+\begin{equation}
+Y_{g,w}^{\mathrm{eq}}=
+\begin{cases}
+Y_{\mathrm{const}}, &
+  \text{for a prescribed gas-water mass-fraction limit},\\
+Y_{g,w}^{\mathrm{EOS}}(p_g,T_{\mathrm{abs}},x), &
+  \text{when the brine--CO$_2$ fluid-state model is used}.
+\end{cases}
+\label{eq:water-equilibrium}
+\end{equation}
+In the fluid-state option, the equilibrium value depends on gas pressure
+$p_g$, absolute temperature $T_{\mathrm{abs}}$, and aqueous salinity $x$.
+Temperature is converted to kelvin when the supplied temperature variable is
+in degrees Celsius:
+\begin{equation}
+T_{\mathrm{abs}}=
+\begin{cases}
+T, & T\text{ supplied in kelvin},\\
+T+273.15, & T\text{ supplied in degrees Celsius}.
+\end{cases}
+\end{equation}
+
+\subsection{Gas-phase threshold}
+
+Evaporation is permitted only when a gas phase is sufficiently present:
+\begin{equation}
+H_g=
+\begin{cases}
+1, & S_g>S_{g,\min},\\
+0, & S_g\le S_{g,\min},
+\end{cases}
+\label{eq:gas-threshold}
+\end{equation}
+where $S_{g,\min}$ is the minimum gas saturation.  This hard threshold prevents
+evaporation into a vanishing or absent gas phase.
+
+\subsection{Evaporation rate}
+
+The kinetic rate per unit liquid mass is
+\begin{equation}
+  q_e
+  =k_e H_g\pos{Y_{g,w}^{\mathrm{eq}}-Y_{g,w}}.
+  \label{eq:evaporation-specific}
+\end{equation}
+The corresponding water transfer per unit bulk volume is
+\begin{equation}
+  \boxed{
+  E=\phi S_\ell\rho_\ell k_e H_g
+  \pos{Y_{g,w}^{\mathrm{eq}}-Y_{g,w}}
+  }.
+  \label{eq:evaporation}
+\end{equation}
+
+This formulation has the following physical behavior:
+\begin{itemize}
+  \item If $S_g\le S_{g,\min}$, then $E=0$.
+  \item If $Y_{g,w}<Y_{g,w}^{\mathrm{eq}}$, the gas is undersaturated and
+  liquid water evaporates.
+  \item If $Y_{g,w}\ge Y_{g,w}^{\mathrm{eq}}$, then $E=0$.
+  \item The law is one-way: it represents evaporation but not condensation.
+  \item The transfer increases with liquid inventory
+  $\phi S_\ell\rho_\ell$, kinetic coefficient $k_e$, and gas-water
+  undersaturation.
+\end{itemize}
+
+The threshold-current-porosity formulation contains no additional multiplier
+based on the gas-phase CO$_2$ mass fraction.
+
+\subsection{Water conservation between phases}
+
+When the same transfer is applied as a gas-water source and a liquid-water
+sink,
+\begin{align}
+  \left.\frac{\partial M_{g,w}}{\partial t}\right|_{\mathrm{evap}}
+  &=+E,
+  \label{eq:gas-water-source}\\
+  \left.\frac{\partial M_{\ell,w}}{\partial t}\right|_{\mathrm{evap}}
+  &=-E.
+  \label{eq:liquid-water-sink}
+\end{align}
+Therefore,
+\begin{equation}
+  \left.
+  \frac{\partial(M_{g,w}+M_{\ell,w})}{\partial t}
+  \right|_{\mathrm{evap}}=0,
+\end{equation}
+so evaporation redistributes water between phases without changing total
+water mass.
+
+\section{Kinetic salt precipitation and dissolution}
+
+\subsection{Halite solubility}
+
+The saturation mass fraction is represented by
+\begin{equation}
+x_s=
+\begin{cases}
+x_{s,\mathrm{const}}, & \text{for prescribed constant solubility},\\
+x_s(T_{\mathrm{abs}}), &
+  \text{when the brine fluid-property model is used}.
+\end{cases}
+\label{eq:halite-solubility}
+\end{equation}
+The difference between the actual dissolved salt fraction and the solubility,
+$x-x_s$, determines whether precipitation or dissolution is thermodynamically
+favored.
+
+\subsection{Precipitation}
+
+For a supersaturated liquid, the precipitation rate per unit liquid mass is
+\begin{equation}
+  q_p=k_p\pos{x-x_s}.
+  \label{eq:precipitation-specific}
+\end{equation}
+The precipitation transfer per unit bulk volume is
+\begin{equation}
+  \boxed{
+  P=\phi S_\ell\rho_\ell k_p\pos{x-x_s}
+  }.
+  \label{eq:precipitation}
+\end{equation}
+Consequently, precipitation occurs only for $x>x_s$.  Its magnitude is
+proportional to the current liquid mass in the pores and to the degree of
+supersaturation.
+
+\subsection{Dissolution}
+
+Liquid undersaturation is measured by
+\begin{equation}
+  U=1-\frac{x}{x_s}.
+  \label{eq:undersaturation}
+\end{equation}
+The dissolution transfer per unit bulk volume is
+\begin{equation}
+  \boxed{
+  D=k_d\pos{m_s}S_\ell\pos{1-\frac{x}{x_s}}
+  }.
+  \label{eq:dissolution}
+\end{equation}
+Dissolution therefore requires both
+\begin{equation}
+  x<x_s
+  \qquad\text{and}\qquad
+  m_s>0.
+\end{equation}
+The factor $\pos{m_s}$ limits dissolution to locations containing solid salt,
+while $S_\ell$ limits it to liquid-filled pore space.  Porosity and liquid
+density do not multiply $D$ because $m_s$ is already defined as solid mass per
+unit bulk volume.
+
+\subsection{Net dissolved-to-solid transfer}
+
+The net rate of transfer from dissolved salt to solid halite is
+\begin{equation}
+  \boxed{
+  N=P-D
+  =
+  \phi S_\ell\rho_\ell k_p\pos{x-x_s}
+  -
+  k_d\pos{m_s}S_\ell\pos{1-\frac{x}{x_s}}
+  }.
+  \label{eq:net-salt-transfer}
+\end{equation}
+Its interpretation is
+\begin{equation}
+\begin{array}{rcll}
+N>0 &:& \text{net precipitation},\\
+N=0 &:& \text{no net salt transfer},\\
+N<0 &:& \text{net dissolution}.
+\end{array}
+\end{equation}
+
+The positive-part functions make precipitation and dissolution mutually
+exclusive:
+\begin{itemize}
+  \item $x>x_s$: $P>0$ and $D=0$;
+  \item $x=x_s$: $P=D=0$;
+  \item $x<x_s$: $P=0$, while $D>0$ only if solid halite and liquid are present.
+\end{itemize}
+
+\subsection{Salt conservation}
+
+The transfer enters the dissolved- and solid-salt balances with opposite signs:
+\begin{align}
+  \left.\frac{\partial M_{\ell,s}}{\partial t}\right|_{\mathrm{reaction}}
+  &=-N,
+  \label{eq:dissolved-salt-balance}\\
+  \left.\frac{\partial m_s}{\partial t}\right|_{\mathrm{reaction}}
+  &=+N.
+  \label{eq:solid-salt-balance}
+\end{align}
+Thus,
+\begin{equation}
+  \left.
+  \frac{\partial(M_{\ell,s}+m_s)}{\partial t}
+  \right|_{\mathrm{reaction}}=0.
+  \label{eq:total-salt-conservation}
+\end{equation}
+The formulation conserves total salt locally: precipitation removes dissolved
+salt and creates the same mass of solid salt, while dissolution performs the
+reverse transfer.
+
+\section{Role of current porosity}
+
+The models use the instantaneous porosity $\phi(t)$ rather than the porosity
+from the preceding time level.  Physically, $\phi S_\ell\rho_\ell$ is the
+current liquid mass per unit bulk volume available for evaporation or
+precipitation.  A smaller current pore volume therefore reduces both of these
+transfer rates when the remaining state variables are fixed.
+
+Dissolution is scaled by the existing solid mass per bulk volume, $m_s$, rather
+than by $\phi\rho_\ell$.  Its dependence on pore structure enters through the
+liquid saturation and through any separate physical model relating solid salt,
+porosity, and the fluid state.
+
+If a separate porosity law makes $\phi$ decrease as halite accumulates, the
+coupled physics produces the feedback
+\[
+  \text{precipitation}
+  \;\longrightarrow\;
+  \text{more solid halite}
+  \;\longrightarrow\;
+  \text{lower porosity}
+  \;\longrightarrow\;
+  \text{less liquid inventory per bulk volume}.
+\]
+The exact relationship between $\phi$ and $m_s$ is not defined by these two
+kinetic files; it is supplied by the selected PorousFlow porosity model.
+
+\section{Physical regimes}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{p{0.26\linewidth}p{0.32\linewidth}p{0.32\linewidth}}
+\toprule
+Regime & Condition & Result\\
+\midrule
+No gas available
+& $S_g\le S_{g,\min}$
+& no kinetic water evaporation\\
+Gas undersaturated in water
+& $S_g>S_{g,\min}$ and $Y_{g,w}<Y_{g,w}^{\mathrm{eq}}$
+& evaporation at rate $E>0$\\
+Gas at or above water equilibrium
+& $Y_{g,w}\ge Y_{g,w}^{\mathrm{eq}}$
+& no evaporation; condensation is not represented\\
+Brine supersaturated in NaCl
+& $x>x_s$
+& halite precipitation, $N=P>0$\\
+Brine exactly saturated
+& $x=x_s$
+& no precipitation or dissolution\\
+Brine undersaturated with solid present
+& $x<x_s$ and $m_s>0$
+& halite dissolution, $N=-D<0$\\
+Brine undersaturated without solid
+& $x<x_s$ and $m_s\le0$
+& no dissolution because no solid reservoir is available\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Parameters and physical meaning}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{p{0.34\linewidth}p{0.55\linewidth}}
+\toprule
+Parameter & Physical role\\
+\midrule
+\multicolumn{2}{l}{\textbf{Water evaporation}}\\
+\code{rate\_coefficient}
+& $k_e$, controlling the approach toward gas-water equilibrium\\
+\code{gas\_water\_mass\_fraction\_limit}
+& prescribed value of $Y_{g,w}^{\mathrm{eq}}$\\
+\code{fluid\_state}
+& brine--CO$_2$ equilibrium model used instead of a constant limit\\
+\code{minimum\_gas\_saturation}
+& $S_{g,\min}$, below which evaporation is suppressed\\
+\code{xnacl}
+& aqueous salinity used by the equilibrium fluid-state model\\
+\code{liquid\_phase}, \code{gas\_phase}
+& indices identifying the aqueous and gas phases\\
+\code{water\_component}
+& index identifying water in the phase compositions\\
+\addlinespace
+\multicolumn{2}{l}{\textbf{Salt precipitation and dissolution}}\\
+\code{xnacl}
+& aqueous NaCl mass fraction $x$\\
+\code{solid\_salt}
+& solid-halite mass per unit bulk volume $m_s$\\
+\code{rate\_coefficient}
+& $k_p$, controlling precipitation kinetics\\
+\code{dissolution\_rate\_coefficient}
+& $k_d$, controlling dissolution kinetics\\
+\code{solubility}
+& prescribed saturation mass fraction $x_s$\\
+\code{brine\_fp}
+& fluid-property model for temperature-dependent $x_s$\\
+\code{liquid\_phase}
+& index identifying the aqueous phase\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The \code{source\_sign} parameter determines whether a kernel instance applies
+a transfer as a source or a sink.  Opposite signs are used for the two phases
+in evaporation and for the dissolved and solid forms in salt reaction, as
+shown in Equations~\eqref{eq:gas-water-source}--\eqref{eq:liquid-water-sink}
+and \eqref{eq:dissolved-salt-balance}--\eqref{eq:solid-salt-balance}.
+
+\section{Units}
+
+If density is measured in $\mathrm{kg\,m^{-3}}$ and time in seconds, then
+\begin{align*}
+[\phi]&=[S_\ell]=[S_g]=[x]=[x_s]=[Y_{g,w}]=1,\\
+[\rho_\ell]&=\mathrm{kg\,m^{-3}},\\
+[m_s]&=\mathrm{kg\,m^{-3}}\ \text{of bulk medium},\\
+[k_e]&=[k_p]=[k_d]=\mathrm{s^{-1}},\\
+[E]&=[P]=[D]=[N]=\mathrm{kg\,m^{-3}\,s^{-1}}.
+\end{align*}
+The actual time unit may differ, provided the three kinetic coefficients use
+the inverse of that same time unit.
+
+\section{Compact formulation}
+
+The complete physical transfer laws are
+\begin{align}
+E &=
+\phi S_\ell\rho_\ell k_e
+\mathbf{1}_{S_g>S_{g,\min}}
+\pos{Y_{g,w}^{\mathrm{eq}}-Y_{g,w}},
+\label{eq:compact-water}\\[4pt]
+N &=
+\phi S_\ell\rho_\ell k_p\pos{x-x_s}
+-
+k_d\pos{m_s}S_\ell\pos{1-\frac{x}{x_s}}.
+\label{eq:compact-salt}
+\end{align}
+The water transfer is applied positively to gas water and negatively to liquid
+water.  The salt transfer is applied positively to solid halite and negatively
+to dissolved salt.  These opposite transfers express local conservation of
+water and salt.
+
+\end{document}
