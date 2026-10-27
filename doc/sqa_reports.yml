@@ -1,0 +1,6 @@
+Applications:
+    impres_kin:
+        app_types:
+            - ImpresKinApp
+        content_directory: ${ROOT_DIR}/doc/content
+        log_default: WARNING
