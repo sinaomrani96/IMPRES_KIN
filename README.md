@@ -34,12 +34,6 @@ make -C unit -j2
 ./unit/run_tests
 ```
 
-For an existing compatible MOOSE checkout, skip `checkout_moose.sh` and set
-`export MOOSE_DIR=/absolute/path/to/moose`. The Makefile also recognizes a checkout
-inside `IMPRES_KIN/moose`. Use the same `MOOSE_DIR` for builds and tests.
-Two parallel compile jobs are suitable for the original 8 GB development machine;
-increase the count according to available memory.
-
 ## Run
 
 ```bash
@@ -48,11 +42,6 @@ increase the count according to available memory.
 
 Use `./impres_kin-opt --help` for command-line options and
 `./impres_kin-opt --dump` to inspect the registered object syntax.
-[`examples/`](examples) contains the migrated research inputs, including
-`salt_evaporation_case.i`, AD/FV variants, and diagnostic studies. These are research
-cases with different model choices and costs; the automated verification set is
-under [`test/tests/`](test/tests), with property/fluid-state tests under [`unit/`](unit).
-Examples are retained for development and are not all validated benchmarks.
 
 
 See [`doc/migration/class_names.json`](doc/migration/class_names.json) for the
