@@ -54,14 +54,6 @@ cases with different model choices and costs; the automated verification set is
 under [`test/tests/`](test/tests), with property/fluid-state tests under [`unit/`](unit).
 Examples are retained for development and are not all validated benchmarks.
 
-## Naming and development
-
-The C++ application is `ImpresKinApp`; the executable is `impres_kin-opt`.
-Custom objects use `ImpresKin...`, `ADImpresKin...`, and `FVImpresKin...` names.
-For example, the former `PorousFlowKineticSaltPrecipitation` is now
-`ImpresKinKineticSaltPrecipitation`. Generic `My...` names were replaced with
-names describing their function. Standard MOOSE object names and `PorousFlow_*`
-material property names retain their framework names.
 
 See [`doc/migration/class_names.json`](doc/migration/class_names.json) for the
 complete rename map, [`doc/migration/README.md`](doc/migration/README.md) for migration
